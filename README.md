@@ -39,4 +39,4 @@ java -jar Verifiable-Grid-Planner-1.0.0.jar
 
 ## Reference
 
-Fan, W., Hu, K., Diao, H., Hu, S., Wang, Z., Huang, Z., & Liu, Z. (2026). *LEAP: Lean as Policy for Verifiable Robot Control*. arXiv preprint arXiv:2611.36564.
+Fan, W., Hu, K., Diao, H., Hu, S., Wang, Z., Huang, Z., & Liu, Z. (2026). *LEAP: Lean as Policy for Verifiable Robot Control*. [arXiv preprint arXiv:2611.36564](https://arxiv.org/abs/2611.36564).
