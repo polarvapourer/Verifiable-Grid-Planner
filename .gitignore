@@ -1,0 +1,17 @@
+# Compiled Java bytecode and build folders
+*.class
+out/
+target/
+build/
+
+# IDE project files (VS Code & IntelliJ IDEA)
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS and environment files
+.DS_Store
+Thumbs.db
+.env
