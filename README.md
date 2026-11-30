@@ -31,7 +31,7 @@ The checker does not choose or optimize routes. It only verifies that a route ob
 
 ## Run
 
-Download the executable JAR from the project's GitHub Releases page, then run it with Java 21 or newer:
+Download the [Verifiable-Grid-Planner-1.0.0.jar](https://github.com/polarvapourer/Verifiable-Grid-Planner/releases/download/v1.0.0/Verifiable-Grid-Planner-1.0.0.jar) from the [latest release](https://github.com/polarvapourer/Verifiable-Grid-Planner/releases/latest), then run it with Java 21 or newer:
 
 ```powershell
 java -jar Verifiable-Grid-Planner-1.0.0.jar
