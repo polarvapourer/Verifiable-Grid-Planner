@@ -55,15 +55,15 @@ Running `GridVerifierDemo` executes three experiments on a 6×6 grid with seven 
 ### Prerequisites
 - **Java 21 or newer** (developed and tested on Amazon Corretto JDK 25)
 
-### From Terminal (VS Code / Command Prompt / PowerShell)
+### From Terminal (VS Code Terminal / PowerShell / Command Prompt)
+Open a terminal in the root project folder and run:
+
 ```bash
 javac src/GridVerifierDemo.java
 java -cp src GridVerifierDemo
 ```
 
-### From VS Code
-1. Open `src/GridVerifierDemo.java`.
-2. Click the **Run** button directly above `public static void main(String[] args)`.
+*(If you have Microsoft's **Extension Pack for Java** installed in VS Code, you can also open `src/GridVerifierDemo.java` and click the **Run Java** play icon `▷` in the top-right corner.)*
 
 ---
 
