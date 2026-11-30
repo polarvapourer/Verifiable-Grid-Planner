@@ -6,18 +6,6 @@ In robotics and AI planning, generating an efficient path and verifying that the
 
 ---
 
-## Project Structure
-
-```text
-verifiable-grid-planner/
-├── src/
-│   └── GridVerifierDemo.java   # 6x6 verifiable grid planner & specification gap experiment
-├── .gitignore                  # Excludes compiled .class files and IDE metadata (.vscode/, .idea/)
-└── README.md                   # Project documentation
-```
-
----
-
 ## Architecture
 
 `GridVerifierDemo.java` separates environment data, formal verification, route optimization, and physical execution into four independent components:
