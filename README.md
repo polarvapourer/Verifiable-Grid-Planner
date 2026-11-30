@@ -50,20 +50,46 @@ Running `GridVerifierDemo` executes three experiments on a 6×6 grid with seven 
 
 ---
 
-## How to Run
+## Build and Run
 
 ### Prerequisites
 - **Java 21 or newer** (developed and tested on Amazon Corretto JDK 25)
 
-### From Terminal (VS Code Terminal / PowerShell / Command Prompt)
-Open a terminal in the root project folder and run:
+### Run from source
 
-```bash
-javac src/GridVerifierDemo.java
-java -cp src GridVerifierDemo
+From the project root:
+
+```powershell
+New-Item -ItemType Directory -Force -Path build/classes | Out-Null
+javac --release 21 -d build/classes src/GridVerifierDemo.java
+java -cp build/classes GridVerifierDemo
 ```
 
+Make sure `java -version` uses Java 21 or newer as well; the runtime and compiler on your `PATH` may be from different installations.
+
 *(If you have Microsoft's **Extension Pack for Java** installed in VS Code, you can also open `src/GridVerifierDemo.java` and click the **Run Java** play icon `▷` in the top-right corner.)*
+
+### Build a release JAR
+
+From the project root, compile for Java 21 and package an executable JAR:
+
+```powershell
+New-Item -ItemType Directory -Force -Path build/classes, dist | Out-Null
+javac --release 21 -d build/classes src/GridVerifierDemo.java
+jar --create --file dist/Verifiable-Grid-Planner-1.0.0.jar --main-class GridVerifierDemo -C build/classes .
+```
+
+Run the JAR with Java 21 or newer:
+
+```powershell
+java -jar dist/Verifiable-Grid-Planner-1.0.0.jar
+```
+
+The generated `build/` and `dist/` folders and JAR files are ignored by Git. Attach the JAR from `dist/` to a GitHub Release; it is not included in source commits.
+
+### Keeping local files private
+
+Keep credentials and personal files out of the repository. `.gitignore` excludes environment files, common private-key/keystore formats, and the root `secrets/` and `private-data/` folders. These rules only affect untracked files; check Git's tracked-file list before publishing and rotate any credentials that were previously committed.
 
 ---
 

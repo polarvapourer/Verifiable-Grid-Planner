@@ -1,8 +1,10 @@
 # Compiled Java bytecode and build folders
 *.class
-out/
-target/
-build/
+/out/
+/target/
+/build/
+/dist/
+*.jar
 
 # IDE project files (VS Code & IntelliJ IDEA)
 .vscode/
@@ -11,7 +13,19 @@ build/
 *.iws
 *.ipr
 
-# OS and environment files
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+/secrets/
+/private-data/
+
+# OS files
 .DS_Store
 Thumbs.db
-.env
